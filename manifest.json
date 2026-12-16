@@ -1,9 +1,32 @@
 {
   "format": 1,
-  "updatedAt": "2026-12-16T15:21:38Z",
+  "updatedAt": "2026-12-16T16:40:55Z",
   "keyId": "stark-patch-2026",
   "publicKey": "82057c4a062a6a9f8fe47b3ec71a32609b326dfa5abfbbdbcad0edf8adc42eb7",
   "licensePublicKey": "1be4367b515cf3a87fb3861f1ad089af59fd8b1eb223d421c66cb29385a484ef",
-  "apps": {},
-  "signature": "61ec16fe7e2d107a1e08bda61f2fff5b5f94c55fcc901ba7aa845b0f7fd677dcfb609132a265c920f732890899d50d0865d4070055c4d5b2a8ea33311221f90b"
+  "apps": {
+    "srk": {
+      "name": "SRK",
+      "latestVersion": 2,
+      "updatedAt": "2026-12-16T16:40:52Z",
+      "patches": [
+        {
+          "patchId": "miruroapi",
+          "version": 2,
+          "kind": "fixchannel",
+          "providers": [
+            "miruroapi"
+          ],
+          "appMinVersion": "1.0.0",
+          "publishedAt": "2026-12-16T16:40:52Z",
+          "notes": "Provider endpoint refresh (signed test update)",
+          "sha256": "4eb3fc8f9545c54c2209b23bacd86c95a3e8882e7abd1dd7841679791a562590",
+          "size": 939,
+          "url": "https://github.com/Mrinsighter1/stark-patches/releases/download/patches/srk--miruroapi--v2.json",
+          "asset": "srk--miruroapi--v2.json"
+        }
+      ]
+    }
+  },
+  "signature": "8f4c5528c0fa478fbf196d6ed210c05a4ea539ba61656ec0602a7feb697e792af52363070393f645d3997c637558796543b631c8ca7ae534abb6d6582f519d01"
 }
