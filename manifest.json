@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "updatedAt": "2026-12-16T15:21:38Z",
+  "keyId": "stark-patch-2026",
+  "publicKey": "82057c4a062a6a9f8fe47b3ec71a32609b326dfa5abfbbdbcad0edf8adc42eb7",
+  "licensePublicKey": "1be4367b515cf3a87fb3861f1ad089af59fd8b1eb223d421c66cb29385a484ef",
+  "apps": {},
+  "signature": "61ec16fe7e2d107a1e08bda61f2fff5b5f94c55fcc901ba7aa845b0f7fd677dcfb609132a265c920f732890899d50d0865d4070055c4d5b2a8ea33311221f90b"
+}
