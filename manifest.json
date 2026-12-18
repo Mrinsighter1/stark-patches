@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": "2026-12-16T16:40:55Z",
+  "updatedAt": "2026-12-18T10:23:06Z",
   "keyId": "stark-patch-2026",
   "publicKey": "82057c4a062a6a9f8fe47b3ec71a32609b326dfa5abfbbdbcad0edf8adc42eb7",
   "licensePublicKey": "1be4367b515cf3a87fb3861f1ad089af59fd8b1eb223d421c66cb29385a484ef",
@@ -28,5 +28,38 @@
       ]
     }
   },
-  "signature": "8f4c5528c0fa478fbf196d6ed210c05a4ea539ba61656ec0602a7feb697e792af52363070393f645d3997c637558796543b631c8ca7ae534abb6d6582f519d01"
+  "releases": {
+    "miruro-v1-srk-tui": {
+      "logicalId": "miruro-v1-srk-tui",
+      "patchId": "miruro",
+      "providerId": "miruro",
+      "providerVersion": 1,
+      "version": 1,
+      "channel": "staging",
+      "publishedAt": "2026-12-18T10:22:58Z",
+      "notes": "miruro browser-render source fails live (Cloudflare challenge on its site); declarative adapter routes the same upstream catalogue through a live-verified public JSON API. Sub lane only; dub stays not-applicable for this provider key.",
+      "artifacts": [
+        {
+          "artifactId": "srk-tui-miruro-v1",
+          "targetAppId": "srk-tui",
+          "kind": "adapter",
+          "abi": "adapter-v1",
+          "protocolVersion": 1,
+          "minAppVersion": "1.0.0",
+          "providerId": "miruro",
+          "providerVersion": 1,
+          "patchId": "miruro",
+          "version": 1,
+          "channel": "staging",
+          "url": "https://github.com/Mrinsighter1/stark-patches/releases/download/patches/srk-tui--miruro--v1.json",
+          "sha256": "5dd48a2861d9a605240db53f48ca76cb9f6341c36d369770eb771bd6ecb62a38",
+          "size": 1180,
+          "asset": "srk-tui--miruro--v1.json",
+          "notes": "declarative adapter JSON only; verified 1080p HLS ladder and English subtitles on the public fixture",
+          "publishedAt": "2026-12-18T10:22:58Z"
+        }
+      ]
+    }
+  },
+  "signature": "e7cdb30a33a1465940fb4e708e91b130752f3a6e5551f37e7f316b6278001b1ac9635e2b11934f00e1f55c1b72baa113455d2de4d0c819f5d1e0392b73123a03"
 }
